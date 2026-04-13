@@ -12,7 +12,7 @@
 
     echo "<h3>Ejercicio 1</h3>";
 
-    $edad = 15;
+    $edad = 15;sss
     $acompanado = 1;
 
     if ($edad < 0) {
